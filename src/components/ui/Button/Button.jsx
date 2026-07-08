@@ -1,16 +1,8 @@
-function Button({ children, variant = "primary", onClick }) {
-  const variants = {
-    primary:
-      "bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-white",
-
-    secondary:
-      "border border-[var(--color-text)] text-white hover:bg-white hover:text-black",
-  };
-
+function Button({ children, onClick, className = "" }) {
   return (
     <button
       onClick={onClick}
-      className={`rounded-xl px-6 py-3 font-semibold transition duration-300 ${variants[variant]}`}
+      className={`w-full rounded-xl bg-(--color-primary) py-3 font-semibold text-white transition duration-300 hover:bg-(--color-primary-hover) ${className}`}
     >
       {children}
     </button>

@@ -1,4 +1,6 @@
 import Button from "../../ui/Button";
+import ProductPrice from "../ProductPrice";
+import ProductRating from "../ProductRating";
 
 function ProductCard({ product }) {
   return (
@@ -11,15 +13,9 @@ function ProductCard({ product }) {
 
       <h3 className="mt-1 text-lg font-bold">{product.name}</h3>
 
-      <div className="mt-4 flex items-center gap-3">
-        <span className="text-2xl font-black">S/ {product.price}</span>
+      <ProductPrice price={product.price} oldPrice={product.oldPrice} />
 
-        <span className="text-(--color-muted) line-through">
-          S/ {product.oldPrice}
-        </span>
-      </div>
-
-      <div className="mt-2">⭐ {product.rating}</div>
+      <ProductRating rating={product.rating} reviews={product.reviews} />
 
       <div className="mt-6">
         <Button>Agregar al carrito</Button>
