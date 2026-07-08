@@ -8,7 +8,7 @@ function App() {
     <div className="min-h-screen bg-(--color-background)">
       <Navbar />
       <Hero />
-      <BrandSection />
+      // <BrandSection />
       <FeaturedProducts />
     </div>
   );
